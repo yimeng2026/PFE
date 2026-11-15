@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "pfe-open-diffusion/v1",
+  "scope": "Explicit mathematical reference models only; not a physical discovery or experimental validation",
+  "boundary": {
+    "forward": {
+      "model": "two_layer_steady_diffusion",
+      "resistance": 1.5,
+      "heat_flux": 0.6666666666666666,
+      "interface_temperature": 0.33333333333333337,
+      "interface_temperature_jump": 0.0,
+      "identifiability": "boundary_response_not_unique",
+      "evidenceUpgrade": false
+    },
+    "reversedLayers": {
+      "model": "two_layer_steady_diffusion",
+      "resistance": 1.5,
+      "heat_flux": 0.6666666666666666,
+      "interface_temperature": 0.6666666666666667,
+      "interface_temperature_jump": 0.0,
+      "identifiability": "boundary_response_not_unique",
+      "evidenceUpgrade": false
+    },
+    "subdivisionInvariantResistance": 1.5,
+    "explicitInterfaceResistance": 1.7
+  },
+  "translation": {
+    "coarse": {
+      "model": "minus_laplacian_zero_boundary_unit_interval",
+      "method": "sine_series_translation",
+      "source": 1.0,
+      "terms": 10,
+      "position": 0.5,
+      "exact": 0.125,
+      "approximate": 0.1250610336966171,
+      "absoluteError": 6.103369661711322e-05,
+      "evidenceUpgrade": false
+    },
+    "fine": {
+      "model": "minus_laplacian_zero_boundary_unit_interval",
+      "method": "sine_series_translation",
+      "source": 1.0,
+      "terms": 1000,
+      "position": 0.5,
+      "exact": 0.125,
+      "approximate": 0.12499999993549744,
+      "absoluteError": 6.4502556074153e-11,
+      "evidenceUpgrade": false
+    }
+  },
+  "tests": {
+    "command": "python pfe-numerical/run_open_diffusion.py",
+    "testsRun": 6,
+    "exitCode": 0
+  },
+  "sourceHashes": {
+    "open_diffusion.py": "becdc1063715d0d9543ddfb7058afe350cabb1c337279b600b9bacd5fee81b5b",
+    "tests/test_open_diffusion.py": "39ecab46d2d62e9db03431817d5e6f84d320afbe1553411728ffd534211350b3"
+  },
+  "evidenceUpgrade": false,
+  "limitations": [
+    "These checks cover explicit toy models, not arbitrary materials or physical theories.",
+    "Equal boundary responses do not uniquely identify internal layer order.",
+    "No laboratory measurement, external dataset, or independent physical replication is claimed."
+  ]
+}
