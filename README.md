@@ -1,8 +1,8 @@
 # PFE — Precision Fitting Engineering
 
-> **质空论工程原型**：从抽象拓扑（空）涌现物理可测量（质）的精度拟合系统。
-> 
-> 与 [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 的关系：SYLVA 是学术总纲（严格形式化），PFE 是工程应用（有效涌现）。
+> **工程定位**：为代理模型建立的精密拟合工程方法论体系——用拟合模型安全、可信、可部署地替代昂贵仿真或真实实验。PFE 是工程工具，不是物理理论。
+>
+> 与 [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 的关系：SYLVA 是学术总纲（严格形式化），PFE 是工程应用（数值验证与工程部署）。
 
 ---
 
@@ -24,32 +24,23 @@
 
 ```
 PFE/
-├── PFE_MANIFESTO.md              # 质空论工程原型完整辨析
-├── README.md                     # 本文件
-├── sylva-release/               # 引用 TOE-SYLVA 核心形式化（只读引用，不直接修改）
-│   └── README.md                # 指向 TOE-SYLVA 的引用说明
-├── sagemath_verification/        # 数值计算引擎（SageMath/Python）
-│   ├── elliptic_curve_reduction.py
-│   ├── dynamical_system_factor_detection.py
-│   ├── rank_verification.py
-│   └── unified_verifier.py
-├── alpha_derivation/             # 精细结构常数因果网络涌现推导
-│   ├── 00_final_report.md
-│   ├── 01_causal_network_simulation.py
-│   ├── 02_fast_simulation.py
-│   └── ...
-├── toe_framework/               # 物理理论计算沙盒（80+ 理论框架）
-│   ├── 01_experimental_verification.md
-│   ├── 05_mathematical_foundations.md
-│   └── ...
-├── pfe-pipelines/               # 端到端自动化管道（新建）
-├── pfe-agents/                  # 自主研究代理集群（新建）
-├── sylva_agents/                # 20 代理集群历史档案
-├── sylva_papers/                # 工程预印本与实验报告
-├── sylva_academic/              # 学术资源（引用 TOE-SYLVA）
-├── sylva_complete/              # 完整历史档案
-└── sylva_formalization/         # 形式化历史（引用 TOE-SYLVA）
+├── README.md / PFE_MANIFESTO.md / PFE_ROADMAP.md   # 入口、方法论与路线
+├── docs/                     # 治理与分工（TOE_REPOSITORY_GOVERNANCE.md 等）
+├── sylva-release/            # TOE-SYLVA 发布引用（只读；历史副本待收敛，见 docs/）
+├── sagemath_verification/    # 数值计算引擎（SageMath/Python）
+├── alpha_derivation/         # 精细结构常数因果网络涌现推导
+├── toe_framework/            # 物理理论计算沙盒（80+ 理论框架）
+├── pfe-pipelines/            # 端到端自动化管道
+├── pfe-agents/               # 自主研究代理集群
+├── pfe-numerical/            # 统一数值计算库
+├── pfe_bridges/              # 与千界花园及外部系统的桥接
+├── qianjie-sync/             # 千界花园同步快照
+└── 其余目录（config/ memory/ papers/ pfe-output/ reports/ research/
+    scripts/ sylva_agents/ sylva_academic/ sylva_complete/ sylva_consumer/
+    sylva_formalization/ sylva_mirror/ sylva_papers/）见各目录 README 或 docs/
 ```
+
+> 上图只列关键目录（11 个），仓库实际有 24 个顶层目录；未列出的多为历史归档与运行产物，不再逐一展开。
 
 ---
 
@@ -195,4 +186,4 @@ MIT License — 工程成果开源，学术引用请指向 TOE-SYLVA。
 
 ## 联系
 
-PFE Precision Fitting Engineering — 质空论工程原型
+PFE Precision Fitting Engineering — 精密拟合工程方法论
