@@ -40,7 +40,7 @@ PFE/
     sylva_formalization/ sylva_mirror/ sylva_papers/）见各目录 README 或 docs/
 ```
 
-> 上图只列关键目录（11 个），仓库实际有 24 个顶层目录；未列出的多为历史归档与运行产物，不再逐一展开。
+> 上图只列 10 个关键目录，仓库实际有 24 个顶层目录；未列出的 14 个多为历史归档与运行产物，见各目录 README 或 docs/。
 
 ---
 
