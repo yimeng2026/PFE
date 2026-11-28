@@ -182,7 +182,9 @@ TOE-SYLVA（学术严格）              PFE（工程有效）
 
 ## 许可证
 
-MIT License — 工程成果开源，学术引用请指向 TOE-SYLVA。
+MIT License — 工程成果开源，学术引用请指向 TOE-SYLVA。第三方派生内容与许可见 [NOTICE.md](NOTICE.md)。
+
+证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
 
 ## 联系
 

@@ -1,6 +1,6 @@
 # PFE 引用 TOE-SYLVA 核心形式化
 
-本目录不直接包含形式化代码，而是**引用** [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 的核心模块。
+本目录包含从 [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 同步的 `.lean` 源码副本（`src/`）、测试与示例（`test/`、`examples/`）及配套文档（`doc/`），均为**只读引用**，不在本仓修改。
 
 ## 引用规则
 
@@ -47,4 +47,4 @@ cd sylva-release/src/
 
 ---
 
-**注意**：PFE 的 `sylva-release/` 目录不应包含直接修改的 `.lean` 文件。所有形式化修改应在 [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 中完成，通过 Git 同步后 PFE 引用。
+**注意**：`sylva-release/` 下的 `.lean` 文件均为 TOE-SYLVA `releases/` 的同步副本（`src/` 与 `releases/src/` 的 12 个同名文件中，7 个字节相同、5 个有修改，差异见 Git 历史），本仓不在此目录直接修改。所有形式化修改应在 [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 中完成，再同步到本目录。
